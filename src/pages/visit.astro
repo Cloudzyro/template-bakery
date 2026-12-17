@@ -24,8 +24,8 @@ import { hoursText } from "../lib/format";
       </dl>
     </div>
     <div class="side">
-      <figure class="map" aria-label="Sketch map of Alder Street and 22nd">
-        <svg viewBox="0 0 400 260" role="img" aria-label="Map: the bakery on the corner of Alder Street and 22nd, across from the library">
+      <figure class="map" aria-label="Sketch map of Alder Street and Station Road">
+        <svg viewBox="0 0 400 260" role="img" aria-label="Map: the bakery on the corner of Alder Street and Station Road, across from the library">
           <rect width="400" height="260" fill="#efe6d8" />
           <rect x="0" y="112" width="400" height="36" fill="#fffaf2" />
           <rect x="232" y="0" width="36" height="260" fill="#fffaf2" />
@@ -35,13 +35,13 @@ import { hoursText } from "../lib/format";
           <rect x="24" y="168" width="192" height="68" rx="4" fill="#e2d6c3" />
           <rect x="284" y="168" width="92" height="68" rx="4" fill="#e2d6c3" />
           <rect x="176" y="168" width="40" height="40" rx="4" fill="#8a4b1c" />
-          <text x="196" y="228" text-anchor="middle" font-size="12" fill="#2a2118" font-family="Albert Sans Variable, sans-serif">Pell &amp; Daughter</text>
+          <text x="196" y="228" text-anchor="middle" font-size="12" fill="#2a2118" font-family="Albert Sans Variable, sans-serif">Ruddock &amp; Daughter</text>
           <text x="330" y="62" text-anchor="middle" font-size="12" fill="#5f5345" font-family="Albert Sans Variable, sans-serif">Library</text>
           <text x="60" y="135" font-size="12" fill="#5f5345" font-family="Albert Sans Variable, sans-serif">Alder Street</text>
-          <text x="250" y="250" font-size="12" fill="#5f5345" font-family="Albert Sans Variable, sans-serif" transform="rotate(-90 250 250)">22nd Avenue</text>
+          <text x="250" y="250" font-size="12" fill="#5f5345" font-family="Albert Sans Variable, sans-serif" transform="rotate(-90 250 250)">Station Road</text>
         </svg>
       </figure>
-      <p class="addr">{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postal}</p>
+      <p class="addr">{site.address.street}<br />{site.address.city} {site.address.postal}</p>
       <p><a class="text-link tnum" href={`tel:${site.phoneHref}`}>{site.phone}</a></p>
       <p>
         <a class="text-link" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${site.address.street}, ${site.address.city}, ${site.address.region}`)}`} rel="noopener">

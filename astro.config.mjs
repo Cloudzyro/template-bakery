@@ -2,7 +2,7 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 
-// Set SITE_URL to your real address (for example https://www.pellanddaughter.com)
+// Set SITE_URL to your real address (for example https://www.ruddockanddaughter.co.uk)
 // so the sitemap, canonical links and social previews point to it.
 const site = process.env.SITE_URL || "https://example.com";
 

@@ -13,7 +13,7 @@ const subject = `Cake order for ${site.legalName}`;
 <Base title="Cakes to order" description={`Layer cakes, bundts, tarts and loaf cakes made to order at ${site.legalName}. Order ${cakeOrders.leadHours / 24} days ahead.`}>
   <PageHead
     title="Cakes to order"
-    intro={`Birthday cakes, small wedding cakes and office loaves, baked the morning you pick them up. Order at least ${cakeOrders.leadHours / 24} days ahead.`}
+    intro={`Birthday cakes, small wedding cakes and office loaves, baked the morning you collect them. Order at least ${cakeOrders.leadHours / 24} days ahead.`}
   />
 
   <section class="wrap" aria-labelledby="cakes-title">
@@ -85,7 +85,7 @@ const subject = `Cake order for ${site.legalName}`;
       <label class="field"><span>Phone <span class="hint">(in case we have a question)</span></span><input name="phone" type="tel" autocomplete="tel" /></label>
       <div class="row">
         <label class="field">
-          <span>Flavor</span>
+          <span>Flavour</span>
           <select name="flavor">{cakeFlavors.map((f) => <option>{f}</option>)}</select>
         </label>
         <label class="field">
@@ -97,15 +97,15 @@ const subject = `Cake order for ${site.legalName}`;
       </div>
       <div class="row">
         <label class="field">
-          <span>Pickup date</span>
+          <span>Collection date</span>
           <input name="pickup_date" type="date" required aria-describedby="lead-help" />
         </label>
         <label class="field">
-          <span>Pickup time</span>
+          <span>Collection time</span>
           <select name="pickup_time">{cakeOrders.pickupWindows.map((w) => <option>{w}</option>)}</select>
         </label>
       </div>
-      <p id="lead-help" class="muted small lead-help">The earliest pickup date is {cakeOrders.leadHours / 24} days from today.</p>
+      <p id="lead-help" class="muted small lead-help">The earliest collection date is {cakeOrders.leadHours / 24} days from today.</p>
       <label class="field">
         <span>Writing on the cake <span class="hint">(up to {cakeOrders.messageMax} letters)</span></span>
         <input name="message_on_cake" maxlength={cakeOrders.messageMax} data-count />
@@ -144,7 +144,7 @@ const subject = `Cake order for ${site.legalName}`;
 
     wireForm(form, "Thank you. We'll email to confirm your cake and the total within a working day.", () => {
       if (dateInput.value && dateInput.value < dateInput.min) {
-        return `Please choose a pickup date from ${new Date(dateInput.min + "T12:00").toLocaleDateString("en-US", { month: "long", day: "numeric" })}. We need ${leadHours / 24} days for every cake.`;
+        return `Please choose a collection date from ${new Date(dateInput.min + "T12:00").toLocaleDateString("en-GB", { month: "long", day: "numeric" })}. We need ${leadHours / 24} days for every cake.`;
       }
       return null;
     });

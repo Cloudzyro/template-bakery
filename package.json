@@ -2,7 +2,7 @@
   "name": "template-bakery",
   "version": "1.0.0",
   "private": true,
-  "description": "A neighborhood bakery website template built with Astro: today's bakes, menu, cakes to order with an order form, wholesale and hours.",
+  "description": "A neighbourhood bakery website template built with Astro: today's bakes, menu, cakes to order with an order form, wholesale and hours.",
   "license": "MIT",
   "type": "module",
   "scripts": {
